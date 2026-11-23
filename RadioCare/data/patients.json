@@ -8,5 +8,16 @@
     "numAssurance": "hjk",
     "soldeCompte": 0.0,
     "historiqueExamensIds": []
+  },
+  {
+    "cinMatricule": "123",
+    "nom": "fd",
+    "prenom": "fds",
+    "dateNaissance": "2006-06-20",
+    "telephone": "54902129",
+    "email": "fds",
+    "numAssurance": "123456",
+    "soldeCompte": 9999999.0,
+    "historiqueExamensIds": []
   }
 ]

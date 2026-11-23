@@ -31,7 +31,11 @@ public class Patient {
 		this.email = email;
 		this.numAssurance = numAssurance;
 		this.soldeCompte = soldeCompte;
-		this.historiqueExamensIds = new ArrayList<>();
+		if (historiqueExamensIds == null) {
+			this.historiqueExamensIds=historiqueExamensIds;
+		}else {
+			this.historiqueExamensIds = historiqueExamensIds;
+		}
 	}
 
 
