@@ -7,11 +7,12 @@ import dao.CompteRenduMedicalDao;
 import entity.CompteRenduMedical;
 
 public class CompteRenduMedicalService {
-	private CompteRenduMedicalDao compteRenduDao;
+	private CompteRenduMedicalDao compteRenduDao = new CompteRenduMedicalDao();
 	
-	public CompteRenduMedicalService() {
-		this.compteRenduDao = new CompteRenduMedicalDao();
-	}
+	
+	
+	
+	
 	public void ajouterCompteRendu(CompteRenduMedical cr) {
 		
 		if (cr.getIdCompteRendu() == null || cr.getIdCompteRendu().isEmpty()) {
@@ -33,6 +34,9 @@ public class CompteRenduMedicalService {
 		compteRenduDao.save(cr);
 		
 	}
+	
+	
+	
 	
 	public void modifierCompteRendu(CompteRenduMedical cr) {
 		if (compteRenduDao.findById(cr.getIdCompteRendu())==null) {

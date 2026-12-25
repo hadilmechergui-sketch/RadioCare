@@ -15,6 +15,7 @@ import com.google.gson.GsonBuilder;
 import entity.CompteRenduMedical;
 
 public class CompteRenduMedicalDao {
+	
 	private String fichier = "data/compte_rendus.json";
 	private List<CompteRenduMedical> compteRendus = new ArrayList<>();
 	private Gson gson = new GsonBuilder()
@@ -53,9 +54,14 @@ public class CompteRenduMedicalDao {
 	}
 	
 	
+	
+	
 	public List<CompteRenduMedical> findAll(){
 		return compteRendus;
 	}
+	
+	
+	
 	public CompteRenduMedical findById(String idCompteRendu) {
 		for(CompteRenduMedical p : compteRendus) {
 			if(p.getIdCompteRendu().equals(idCompteRendu)) {

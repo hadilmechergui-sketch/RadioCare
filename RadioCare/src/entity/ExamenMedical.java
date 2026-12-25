@@ -67,8 +67,8 @@ public class ExamenMedical {
 
 	@Override
 	public String toString() {
-		return "ExamenMedical [idExamen=" + idExamen + ", libelle=" + libelle + ", dureeEstimeeMinutes="
-				+ dureeEstimeeMinutes + "]";
+		return "ExamenMedical [idExamen=" + idExamen + ", codeActe=" + codeActe + ", libelle=" + libelle
+				+ ", dureeEstimeeMinutes=" + dureeEstimeeMinutes + ", tarifHT=" + tarifHT + "]";
 	}
 	
 	

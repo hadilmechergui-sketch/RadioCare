@@ -15,16 +15,29 @@ import com.google.gson.GsonBuilder;
 import entity.Patient;
 
 public class PatientDao {
+	
 	private String fichier = "data/patients.json";
 	private List<Patient> patients = new ArrayList<>();
+	
+	
+	
+	
+	
 	private Gson gson = new GsonBuilder()
 			.registerTypeAdapter(LocalDate.class , new LocalDateAdapter())
 			.setPrettyPrinting()
 			.create();
-			
+		
+	
+	
+	
+	
 	public PatientDao() {
 		charger();
 	}
+	
+	
+	
 	private void charger() {
 		File f = new File(fichier);
 		if (!f.exists()) {
@@ -41,6 +54,10 @@ public class PatientDao {
 		}
 	}
 	
+	
+	
+	
+	
 	private void sauvegarder() {
 		File f = new File(fichier);
 		f.getParentFile().mkdirs();
@@ -48,14 +65,21 @@ public class PatientDao {
 		try (FileWriter writer = new FileWriter(f)){
 			gson.toJson(patients , writer);
 		}catch (IOException e) {
-			throw new RuntimeException("impossible d'ecrire dans le fichier patient.json",e);
+			throw new RuntimeException("impossible d'ecrire dans le fichier patients.json",e);
 		}
 	}
+	
+	
+	
 	
 	
 	public List<Patient> findAll(){
 		return patients;
 	}
+	
+	
+	
+	
 	public Patient findById(String cin) {
 		for(Patient p : patients) {
 			if(p.getCinMatricule().equals(cin)) {
@@ -68,10 +92,16 @@ public class PatientDao {
 	
 	
 	
+	
+	
 	public void save(Patient p) {
 		patients.add(p);
 		sauvegarder();
 	}
+	
+	
+	
+	
 	
 	public void update(Patient p) {
 		for(int i=0 ; i< patients.size();i++) {
@@ -82,6 +112,10 @@ public class PatientDao {
 			}
 		}
 	}
+	
+	
+	
+	
 	
 	public boolean delete(String cin ) {
 		Patient p = findById(cin);

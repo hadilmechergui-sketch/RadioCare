@@ -1,23 +1,24 @@
 [
   {
-    "cinMatricule": "122",
-    "nom": "k",
-    "prenom": "j",
-    "dateNaissance": "2026-11-18",
-    "telephone": "45",
-    "numAssurance": "hjk",
+    "cinMatricule": "5",
+    "nom": "5",
+    "prenom": "5",
+    "dateNaissance": "2006-06-20",
+    "telephone": "5",
+    "email": "5",
+    "numAssurance": "5",
     "soldeCompte": 0.0,
     "historiqueExamensIds": []
   },
   {
-    "cinMatricule": "123",
-    "nom": "fd",
-    "prenom": "fds",
-    "dateNaissance": "2006-06-20",
-    "telephone": "54902129",
-    "email": "fds",
-    "numAssurance": "123456",
-    "soldeCompte": 9999999.0,
+    "cinMatricule": "12345678",
+    "nom": "mia",
+    "prenom": "alberto",
+    "dateNaissance": "2030-07-20",
+    "telephone": "12345678",
+    "email": "miaalberto@gmail.com",
+    "numAssurance": "12345678",
+    "soldeCompte": 0.0,
     "historiqueExamensIds": []
   }
 ]

@@ -1,9 +1,16 @@
 [
   {
-    "idExamen": "EX-002",
-    "codeActe": "ACT-IRM",
-    "libelle": "IRM cerebrale",
-    "dureeEstimeeMinutes": 6,
+    "idExamen": "1",
+    "codeActe": "1",
+    "libelle": "q",
+    "dureeEstimeeMinutes": 2,
+    "tarifHT": 2.0
+  },
+  {
+    "idExamen": "12",
+    "codeActe": "1",
+    "libelle": "f",
+    "dureeEstimeeMinutes": 2,
     "tarifHT": 5.0
   }
 ]

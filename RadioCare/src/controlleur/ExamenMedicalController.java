@@ -8,12 +8,8 @@ import service.ExamenMedicalService;
 
 public class ExamenMedicalController {
 	
-	private ExamenMedicalService examenService ;
+	private ExamenMedicalService examenService =new ExamenMedicalService();;
 
-	public ExamenMedicalController() {
-		
-		this.examenService = new ExamenMedicalService();
-	}
 	
 	public void ajouterExamen(ExamenMedical examen) {
 		examenService.ajouterExamenMedical(examen);
